@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#83d6ef"/><stop offset=".68" stop-color="#fff5c8"/></linearGradient>
+<g id="cloud" fill="#fffbea"><rect y="40" width="206" height="33" rx="17"/><circle cx="65" cy="40" r="33"/><circle cx="116" cy="47" r="45"/></g>
+<g id="tree"><path d="M-18 0L-9 -155H9L19 0" fill="#945833"/><path d="M-95 -130Q-115 -192 -56 -209Q-4 -305 53 -215Q117 -203 95 -135Q94 -63 12 -76Q-82 -52 -95 -130" fill="#479455"/><path d="M-95 -130Q-115 -192 -56 -209Q-4 -305 53 -215Q99 -204 95 -168Q69 -122 13 -150Q-36 -92 -95 -130" fill="#80bd48"/><path d="M-65 -196Q-54 -219 -36 -215Q6 -271 34 -219Q-9 -229 -21 -200Z" fill="#b9d951"/><g fill="#ff6342" stroke="#bb4830" stroke-width="3"><circle cx="-54" cy="-163" r="14"/><circle cx="26" cy="-192" r="15"/><circle cx="54" cy="-117" r="14"/><circle cx="-8" cy="-106" r="13"/></g></g>
+<pattern id="flowers" width="183" height="96" patternUnits="userSpaceOnUse"><path d="M35 40l-7 -16 12 9 6 -15 -3 22M123 81l-6 -12 10 6 4 -14 1 19" fill="#79b545"/><g fill="#fff9d6"><circle cx="86" cy="26" r="5"/><circle cx="95" cy="26" r="5"/><circle cx="91" cy="20" r="5"/><circle cx="91" cy="32" r="5"/></g><circle cx="91" cy="26" r="4" fill="#ffb33b"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0H1600V1000H0Z"/>
+<circle cx="1302" cy="168" r="102" fill="#fff7bc" stroke="#fff2ab55" stroke-width="28"/>
+<use href="#cloud" x="55" y="116"/><use href="#cloud" transform="translate(408 39) scale(.54)"/><use href="#cloud" x="1319" y="203"/><use href="#cloud" x="1040" y="319"/><use href="#cloud" x="-51" y="382"/>
+<path fill="#8ac79d" d="M0 590Q200 388 490 624Q700 443 920 587Q1240 400 1600 560V1000H0"/>
+<path fill="#a9cf53" d="M0 552Q410 591 815 747Q1300 516 1600 596V1000H0"/>
+<g opacity=".83"><use href="#tree" transform="translate(327 656) scale(.49)"/><use href="#tree" transform="translate(416 672) scale(.38)"/><use href="#tree" transform="translate(1240 667) scale(.46)"/><use href="#tree" transform="translate(1328 654) scale(.57)"/></g>
+<path fill="#c4dd65" d="M0 680Q455 579 820 776Q1380 558 1600 689V1000H0"/>
+<use href="#tree" transform="translate(97 794) scale(1.5)"/><use href="#tree" transform="translate(1515 793) scale(1.65)"/>
+<path fill="#99ca48" d="M0 759Q297 702 803 897Q1253 703 1600 755V1000H0"/>
+<path fill="url(#flowers)" d="M0 774Q297 718 803 913Q1253 719 1600 771V1000H0"/>
+</svg>
